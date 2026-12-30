@@ -1,0 +1,11 @@
+# Meson build directory
+builddir/
+
+# Compiled binaries & object files
+*.o
+zerokv
+arkv
+arkv_bench
+
+# Database files generated during testing/benchmarks
+*.db
